@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem Arsip Perusahaan</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .parallax {
+            background-attachment: fixed;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+    </style>
+</head>
+<body class="font-sans bg-gray-50">
+  <form method='POST' action='https://api.office-integrator.com/writer/officeapi/v1/document' enctype='multipart/form-data' target='_self' accept-charset='UTF-8'>
+	<input type='hidden' name='apikey' value='f1302a1d0100693f041793bcfb67a7ef'>
+	<input type='hidden' name='permissions' value='{ "document.export": true, "document.print": true, "document.edit": true, "review.changes.resolve": false, "review.comment": true, "collab.chat": true }'>
+	<input type='hidden' name='editor_settings' value='{ "unit": "in", "language": "en", "view": "pageview" }'>
+	<input type='hidden' name='callback_settings' value='{"save_format":"docx","save_url":"https://domain.com/save.php","context_info":"User or Doc Info"}'>
+	<input type='hidden' name='document_info' value='{"document_name":"Untitled Document","document_id":""}'>
+	<input type='hidden' name='user_info' value='{ "user_id": "1000", "display_name": "Jason" }'>
+	<input type='hidden' name='document_defaults' value='{ "orientation": "portrait", "paper_size": "Letter", "font_name": "Lato", "font_size": 12, "track_changes": "disabled" }'>
+	<input type='submit' value='Open Document'>
+</form>
+            
+            <div class="text-center mt-10">
+                <button class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-2 rounded-lg font-medium">Lihat Semua Arsip</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-10">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">ArsipKu</h3>
+                    <p class="text-gray-400">Sistem manajemen arsip digital untuk perusahaan modern.</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Tautan Cepat</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white">Beranda</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Tentang Kami</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Kebijakan Privasi</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Syarat & Ketentuan</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Kontak</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>Jl. Arsip No. 123, Jakarta</li>
+                        <li>info@arsipku.com</li>
+                        <li>+62 123 4567 890</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Berlangganan</h4>
+                    <p class="text-gray-400 mb-2">Dapatkan pembaruan terbaru dari kami.</p>
+                    <div class="flex">
+                        <input type="email" placeholder="Email Anda" class="px-3 py-2 bg-gray-700 text-white rounded-l focus:outline-none w-full">
+                        <button class="bg-blue-600 hover:bg-blue-700 px-4 py-2 rounded-r">Kirim</button>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-6 text-center text-gray-400">
+                <p>&copy; 2023 ArsipKu. Semua hak dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
